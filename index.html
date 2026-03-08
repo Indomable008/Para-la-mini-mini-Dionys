@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <title>Galaxia para mis Amigos ✨</title>
+    <meta name="description" content="Galaxia interactiva para Dismari, Carlos y Jazmín">
+    <meta property="og:title" content="Para mis Mejores Amigos">
+    <meta property="og:description" content="Una galaxia con palabras de amistad ❤️">
+    <meta property="og:image" content="og-cover.png">
+    <link rel="icon" type="image/png" href="favicon.png">
+    
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Three.js desde CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+    <!-- Canvas principal para Three.js -->
+    <canvas id="galaxy-canvas"></canvas>
+    
+    <!-- Mensaje principal -->
+    <div class="pill">Para mi hermosa Dionys 💕 <span class="heart-multi">✨❤️✨</span></div>
+    
+    <!-- Atribución -->
+    <div class="attribution">Con todo mi amor, para ti Dionys 💫</div>
+    
+    <!-- Mensaje de error (oculto por defecto) -->
+    <div id="err" class="error"></div>
+    
+    <!-- Reproductor de música -->
+    <div class="player">
+        <button id="playBtn">🎵 Play canción de la amistad</button>
+        <span class="file-info" id="fileInfo">🎵 Cargando música...</span>
+    </div>
+    
+    <!-- Canvas para efectos de corazones (doble click) -->
+    <canvas id="fx" style="position:fixed;inset:0;pointer-events:none; z-index:25;"></canvas>
+    
+    <!-- JavaScript externo -->
+    <script src="script.js"></script>
+</body>
+</html>
